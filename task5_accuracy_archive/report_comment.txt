@@ -1,0 +1,1 @@
+Модель прогнозування продажів товарів (Model_pcs_accuracy_calculation) — WMAPE — 6.81 %
